@@ -1,0 +1,7 @@
+{
+  "recommendations": [
+    "ritwickdey.LiveServer",
+    "denoland.vscode-deno",
+    "esbenp.prettier-vscode"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "gunum",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Günüm — gündəlik tapşırıqlar və vərdişlər üçün PWA",
+  "scripts": {
+    "start": "npx --yes serve -l 5500 ."
+  },
+  "license": "MIT"
+}
