@@ -1,6 +1,5 @@
 // Emulatorda: hesab açır, icazəni yoxlayır, qısa müddət sonraya real xatırlatma qurur.
 // Sonra CI tətbiqin prosesini öldürür və bildirişin yenə də gəldiyini yoxlayır.
-import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:gunum/dates.dart';

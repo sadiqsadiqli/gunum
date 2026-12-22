@@ -81,7 +81,7 @@ void main() {
     expect(store.habits.length, 4);
     await t.pump(const Duration(seconds: 4));
     await t.pumpAndSettle();
-    await t.pageBack();
+    await t.tap(find.byType(BackButton));
     await t.pumpAndSettle();
 
     // Yeni tapşırıq

@@ -134,11 +134,9 @@ class _EditorState extends State<_Editor> {
 
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, mainAxisSize: MainAxisSize.min, children: [
       if (_new)
-        Row(children: [
+        Wrap(spacing: 8, runSpacing: 4, crossAxisAlignment: WrapCrossAlignment.center, children: [
           Pick('Tapşırıq', on: !_habit, onTap: () => setState(() => _habit = false)),
-          const SizedBox(width: 8),
           Pick('Vərdiş', on: _habit, onTap: () => setState(() => _habit = true)),
-          const Spacer(),
           TextButton(
             onPressed: () {
               Navigator.pop(context);
